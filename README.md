@@ -1,16 +1,24 @@
-### Hi there 👋
+### Hi there 👋 I'm Malik - Infrastructure Engineer
 
-<!--
-**MalikOseni/MalikOseni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎯 About Me
+Infrastructure Engineer with [X] years of experience specializing in cloud infrastructure, automation, and system administration. Passionate about building scalable, secure, and efficient IT environments.
 
-Here are some ideas to get you started:
+## 🛠️ Technical Skills
+### Cloud & Infrastructure
+- **Cloud Platforms**: Azure, AWS
+- **Virtualization**: VMware vSphere, Hyper-V, Citrix
+- **Operating Systems**: Windows Server, Linux (Ubuntu, RHEL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Networking & Security
+- **Networking**: Cisco, Fortinet, SonicWall, VPN Solutions
+- **Security**: Firewall Management, Active Directory, Group Policy
+- **Monitoring**: SolarWinds, System Performance Optimization
+
+### Automation & Scripting
+- **Scripting**: PowerShell, Bash, Python
+- **Infrastructure as Code**: Terraform, Ansible
+- **CI/CD**: Jenkins, GitHub Actions
+
+## 📫 How to Reach Me
+- LinkedIn: https://www.linkedin.com/in/malik-a-oseni
+- Email: osenimalik03@gmail.com
