@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Malik - Infrastructure Engineer
 
 ## 🎯 About Me
-Infrastructure Engineer with [X] years of experience specializing in cloud infrastructure, automation, and system administration. Passionate about building scalable, secure, and efficient IT environments.
+Infrastructure Engineer with 3 years of experience specializing in cloud infrastructure, automation, and system administration. Passionate about building scalable, secure, and efficient IT environments.
 
 ## 🛠️ Technical Skills
 ### Cloud & Infrastructure
